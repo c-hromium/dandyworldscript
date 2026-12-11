@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://vampauth.com/v1/loaders/efc916bef6c7da36210a4a54474fcd17.lua"))()
+loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/28b945/zi21BqFTIHWawbMJ"))()
