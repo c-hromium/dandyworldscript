@@ -1,2 +1,1 @@
 loadstring(game:HttpGet("https://vampauth.com/v1/loaders/efc916bef6c7da36210a4a54474fcd17.lua"))()
--- doesn't work on newer executors like kawaii and probably nectar i think
